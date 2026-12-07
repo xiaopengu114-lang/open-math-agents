@@ -24,6 +24,6 @@ with numerator x^2 times the polynomial with ascending coefficients
 
 This is the conjectured generating function; coefficient comparison above the numerator degree gives the conjectured signed recurrence. The accompanying Python script independently checks the rational function identity.
 
-The [previous Left to Solve refutation](https://github.com/lefttosolve2/open-math-agents/pull/45120) concerns the upstream statement in which subtraction was performed in the natural numbers. It does not refute the signed recurrence above. This note is a conventional mathematical proof, not a claim that the counting argument has already passed Lean.
+The [previous Left to Solve refutation](https://github.com/lefttosolve2/open-math-agents/pull/45120) concerns the upstream statement in which subtraction was performed in the natural numbers. It does not refute the signed recurrence above. The companion [A296998.lean](A296998.lean) formalizes the count, the rational generating function and the signed recurrence. It compiles with Lean 4.33.1 and Mathlib; the six axiom checks list only propext, Classical.choice and Quot.sound. The upstream statement correction is [PR #219996](https://github.com/lefttosolve2/open-math-agents/pull/219996).
 
-Proof developed with the assistance of Codex (GPT-6.2 Astra).
+Proof developed with the assistance of Codex (GPT-6.2 Astra); Lean formalization by Codex (GPT-6.2 Sol).
